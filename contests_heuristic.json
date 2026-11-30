@@ -43,10 +43,10 @@
       "totalWeight": 12
     },
     "2026": {
-      "count": 16,
+      "count": 17,
       "long": 6,
-      "short": 10,
-      "totalWeight": 11
+      "short": 11,
+      "totalWeight": 11.5
     }
   },
   "contests": [
@@ -742,6 +742,15 @@
       "durationHours": 240,
       "type": "long",
       "weight": 1
+    },
+    {
+      "id": "ahc075",
+      "title": "AtCoder Heuristic Contest 075",
+      "start": "2026-11-29T19:00:00.000+09:00",
+      "end": "2026-11-29T23:00:00.000+09:00",
+      "durationHours": 4,
+      "type": "short",
+      "weight": 0.5
     }
   ]
 }
